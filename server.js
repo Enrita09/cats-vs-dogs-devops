@@ -66,6 +66,15 @@ app.get('/api/visits', async (req, res) => {
   }
 });
 
+app.get('/about', (req, res) => {
+  res.json({
+    application: 'Cats vs Dogs',
+    technology: 'Node.js and Express',
+    purpose: 'DevOps Practical'
+  });
+});
+
+
 module.exports = app;
 
 if (require.main === module) {
