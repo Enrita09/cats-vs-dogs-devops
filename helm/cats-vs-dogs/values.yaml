@@ -1,0 +1,19 @@
+replicaCount: 4
+
+image:
+  repository: enrita09docker/cats-vs-dogs
+  tag: v2
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 3000
+  nodePort: 30081
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    cpu: 500m
+    memory: 256Mi

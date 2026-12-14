@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+
+metadata:
+  name: cats-dogs-background-job
+  namespace: cats-dogs
+
+spec:
+  template:
+    spec:
+      restartPolicy: Never
+
+      containers:
+        - name: background-task
+          image: busybox:1.36
+
+          command:
+            - sh
+            - -c
+            - echo "Cats vs Dogs background task completed"
