@@ -29,6 +29,9 @@ jobs:
       - name: Run Tests
         run: npm test
 
+      - name: Build Check
+        run: node --check server.js
+
   build-and-push:
     needs: test
     if: github.event_name == 'push'
